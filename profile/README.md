@@ -8,7 +8,7 @@ Faciliter l'insertion sociale et professionnelle des personnes en situation de p
 
 ## À propos de ce GitHub
 
-Ce dépôt regroupe les projets réalisés lors de nos ateliers d'animation socio-culturelle : robotique, réalité virtuelle, montage photo/vidéo, etc.
+Ce dépôt regroupe les projets réalisés lors de nos ateliers d'animation socio-culturelle en informatique.
 
 Ces projets permettent aux participants de développer leur autonomie, leurs compétences techniques et leur confiance en eux.
 
